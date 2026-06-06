@@ -223,7 +223,7 @@ class CodeEditor(CodeTextEdit):
 
         while block.isValid() and top <= event.rect().bottom():
             if block.isVisible() and bottom >= event.rect().top():
-                number = str(block_number)
+                number = str(block_number+1)
                 painter.setPen(DARK_BLUE)
                 width = self.line_number_area.width() - 10
                 height = self.fontMetrics().height()
