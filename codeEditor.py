@@ -74,7 +74,7 @@ class CodeTextEdit(QtWidgets.QPlainTextEdit):
         :param line_number: int. line number
         """
         cursor = QtGui.QTextCursor(
-            self.document().findBlockByLineNumber(line_number))
+            self.document().findBlockByNumber(line_number))
         cursor.select(QtGui.QTextCursor.LineUnderCursor)
         text = cursor.selectedText()
         if text.startswith(string):
@@ -89,7 +89,7 @@ class CodeTextEdit(QtWidgets.QPlainTextEdit):
         :param line_number: int. line number
         """
         cursor = QtGui.QTextCursor(
-            self.document().findBlockByLineNumber(line_number))
+            self.document().findBlockByNumber(line_number))
         self.setTextCursor(cursor)
         self.textCursor().insertText(string)
 
